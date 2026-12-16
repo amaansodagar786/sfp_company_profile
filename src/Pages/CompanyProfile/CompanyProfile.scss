@@ -1,0 +1,42 @@
+$sfp-bg: #ffffff;
+$sfp-page-width: 930px;
+$sfp-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+
+body {
+    margin: 0;
+    background: $sfp-bg;
+}
+
+.sfp-profile {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+
+    &__image {
+        display: block;
+        width: 100%;
+        max-width: $sfp-page-width;
+        height: auto;
+        box-shadow: $sfp-shadow;
+        // box-shadow: none;
+        user-select: none;
+    }
+
+    @media (max-width: 992px) {
+        &__image {
+            max-width: 100%;
+            box-shadow: none;
+        }
+    }
+
+    @media (max-width: 768px) {
+        min-height: 100dvh;
+    }
+
+    @media (max-width: 480px) {
+        &__image {
+            width: 100%;
+        }
+    }
+}

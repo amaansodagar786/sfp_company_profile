@@ -1,0 +1,40 @@
+$sfp-bg: #ffffff;
+$sfp-page-width: 930px;
+$sfp-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+
+body {
+    margin: 0;
+    background: $sfp-bg;
+}
+
+.sfp-pdf {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    text-align: center;
+
+    &__wrapper {
+        width: 100%;
+        max-width: $sfp-page-width;
+        box-shadow: $sfp-shadow;
+        user-select: none;
+    }
+
+    @media (max-width: 992px) {
+        &__wrapper {
+            max-width: 100%;
+            box-shadow: none;
+        }
+    }
+
+    @media (max-width: 768px) {
+        min-height: 100dvh;
+    }
+
+    @media (max-width: 480px) {
+        &__wrapper {
+            width: 100%;
+        }
+    }
+}
